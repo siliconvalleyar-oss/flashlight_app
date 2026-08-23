@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Flashlight app launcher icon: square, scalable, minimalist. -->
+  <rect x="0" y="0" width="512" height="512" rx="112" fill="#0B0D12"/>
+  <g>
+    <!-- Bulb glass -->
+    <circle cx="256" cy="216" r="104" fill="#FFC94A"/>
+    <!-- Rays -->
+    <g stroke="#FFC94A" stroke-width="20" stroke-linecap="round">
+      <line x1="256" y1="52"  x2="256" y2="84"/>
+      <line x1="132" y1="92"  x2="154" y2="114"/>
+      <line x1="380" y1="92"  x2="358" y2="114"/>
+      <line x1="96"  y1="216" x2="128" y2="216"/>
+      <line x1="416" y1="216" x2="384" y2="216"/>
+    </g>
+    <!-- Bulb base -->
+    <rect x="212" y="316" width="88" height="24" rx="12" fill="#8A9099"/>
+    <rect x="220" y="352" width="72" height="20" rx="10" fill="#6B7280"/>
+    <rect x="232" y="384" width="48" height="18" rx="9" fill="#4B5563"/>
+  </g>
+</svg>
